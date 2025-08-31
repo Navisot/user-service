@@ -1,0 +1,17 @@
+{
+    "name": "navisot/user-service",
+    "require": {
+        "laravel/framework": "^8.83"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\Services\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Nick Avram",
+            "email": "nikosavr89@gmail.com"
+        }
+    ]
+}
